@@ -1,0 +1,2 @@
+# Using-Antidote-Data-to-Improve-Polarization-and-Fairness-of-Recommender-Systems
+Recommender systems have become an integral part of our daily lives, helping us discover content to read, watch, and purchase. While these systems are highly beneficial, they can also reinforce social issues such as bias, discrimination, and polarization. To address these challenges, the authors propose an innovative solution called ”antidote data.
